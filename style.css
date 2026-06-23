@@ -1,0 +1,53 @@
+@import 
+url('https://fonts.googleapis.com/css2?family=Comforter&family=Source+Sans+3:wght@400;500;700;900&display=swap');
+
+body {
+    background-image: linear-gradient(to right, #15aca3, #087db2);
+    font-family: 'Source Sans 3', sans-serif;
+    text-align: center;
+}
+
+.container {
+    background-color: white;
+    width: 70%;
+    margin: 50px auto 0 auto;
+    padding: 25px;
+    border-radius: 30px;
+    border: 1.5px solid black;
+}
+
+.logo {
+    width: 25%;
+}
+
+.wlcm {
+    margin-bottom: 0px;
+    font-family: 'Comforter', cursive;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.hero-title {
+    margin: -0.5rem;
+    font-weight: 900;
+    font-family: 'Source Sans 3', sans-serif;
+}
+
+.btn {
+    margin: 15px 0 100px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: #0ea4e4;
+    color: white;
+    font-family: 'Source Sans 3', sans-serif;
+    font-weight: bolder;
+}
+
+.note {
+    font-size: 1rem;
+}
+
+.cta {
+    border-bottom: 2px solid #0ea4e4;
+}
